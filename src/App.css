@@ -1,0 +1,63 @@
+.app,
+.content {
+    height: 100Vh;
+    width: 100%;
+}
+
+/* Hide scrollbar by default, show it when scrolling */
+.content {
+    /* background-image: url('/public/background-image.png'); */
+    /* background: linear-gradient(-1deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 23%, rgba(0, 212, 255, 1) 65%); */
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    overflow-y: auto;
+    /* Needed for scrolling */
+    scrollbar-width: thin;
+    /* Firefox */
+    scrollbar-color: transparent transparent;
+    /* Firefox */
+
+    -ms-overflow-style: none;
+    /* IE/Edge */
+}
+
+/* Hide scrollbar in Chrome, Safari, Edge */
+.content::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+/* Show scrollbar on hover or scroll */
+.content:hover::-webkit-scrollbar {
+    width: 6px;
+}
+
+/* Scrollbar track */
+.content:hover::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Scrollbar thumb */
+.content:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.app {
+    overflow: hidden !important;
+    display: flex;
+}
+
+.upload_image {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px red solid; */
+}
+
+.pointer {
+    cursor: pointer;
+}
